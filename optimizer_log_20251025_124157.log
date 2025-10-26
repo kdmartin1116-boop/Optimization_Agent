@@ -1,0 +1,57 @@
+2025-10-25 12:41:57,316 - INFO - Starting optimization scan of: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules
+2025-10-25 12:41:57,320 - INFO - Starting directory scan: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules
+2025-10-25 12:42:57,408 - INFO - Scan complete: 25772 files found, 0 files skipped
+2025-10-25 12:48:29,251 - INFO - Deletion safety check passed: 50 files, 0.000 GB
+2025-10-25 12:48:29,258 - INFO - Creating backup in backup_20251025_124829
+2025-10-25 12:48:29,545 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\es-abstract\2024\TimeString.js
+2025-10-25 12:48:29,547 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\es-abstract\2025\TimeString.js
+2025-10-25 12:48:29,548 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\es-toolkit\dist\array\intersection.d.ts
+2025-10-25 12:48:29,551 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\istanbul-lib-instrument\node_modules\.bin\semver
+2025-10-25 12:48:29,552 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\jest-snapshot\node_modules\.bin\semver
+2025-10-25 12:48:29,554 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\make-dir\node_modules\.bin\semver
+2025-10-25 12:48:29,555 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\es-abstract\2016\ToPropertyKey.js
+2025-10-25 12:48:29,557 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\es-abstract\2017\ToPropertyKey.js
+2025-10-25 12:48:29,559 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\es-abstract\2018\ToPropertyKey.js
+2025-10-25 12:48:29,564 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\es-abstract\2019\ToPropertyKey.js
+2025-10-25 12:48:29,565 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\es-abstract\2020\ToPropertyKey.js
+2025-10-25 12:48:29,567 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\es-abstract\2021\ToPropertyKey.js
+2025-10-25 12:48:29,569 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\es-abstract\2022\ToPropertyKey.js
+2025-10-25 12:48:29,570 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\es-abstract\2023\ToPropertyKey.js
+2025-10-25 12:48:29,571 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\es-abstract\2024\ToPropertyKey.js
+2025-10-25 12:48:29,584 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\es-abstract\2025\ToPropertyKey.js
+2025-10-25 12:48:29,586 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\pure-rand\lib\types\distribution\internals\ArrayInt.d.ts
+2025-10-25 12:48:29,588 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\jest-snapshot\node_modules\semver\internal\parse-options.js
+2025-10-25 12:48:29,589 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\make-dir\node_modules\semver\internal\parse-options.js
+2025-10-25 12:48:29,590 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\istanbul-lib-instrument\node_modules\.bin\semver.cmd
+2025-10-25 12:48:29,592 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\jest-snapshot\node_modules\.bin\semver.cmd
+2025-10-25 12:48:29,596 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\make-dir\node_modules\.bin\semver.cmd
+2025-10-25 12:48:29,597 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\es-abstract\2016\SameValue.js
+2025-10-25 12:48:29,599 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\es-abstract\2017\SameValue.js
+2025-10-25 12:48:29,600 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\es-abstract\2018\SameValue.js
+2025-10-25 12:48:29,601 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\es-abstract\2019\SameValue.js
+2025-10-25 12:48:29,603 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\es-abstract\2020\SameValue.js
+2025-10-25 12:48:29,604 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\es-abstract\2021\SameValue.js
+2025-10-25 12:48:29,605 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\es-abstract\2022\SameValue.js
+2025-10-25 12:48:29,606 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\es-abstract\2023\SameValue.js
+2025-10-25 12:48:29,608 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\es-abstract\2024\SameValue.js
+2025-10-25 12:48:29,610 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\es-abstract\2025\SameValue.js
+2025-10-25 12:48:29,613 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\es-abstract\5\SameValue.js
+2025-10-25 12:48:29,616 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\istanbul-lib-instrument\node_modules\.bin\semver.ps1
+2025-10-25 12:48:29,617 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\jest-snapshot\node_modules\.bin\semver.ps1
+2025-10-25 12:48:29,618 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\make-dir\node_modules\.bin\semver.ps1
+2025-10-25 12:48:29,620 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\resolve\lib\homedir.js
+2025-10-25 12:48:29,622 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\@istanbuljs\load-nyc-config\node_modules\.bin\js-yaml
+2025-10-25 12:48:29,623 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\es-abstract\2016\EnumerableOwnNames.js
+2025-10-25 12:48:29,626 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\foreground-child\node_modules\signal-exit\dist\mjs\browser.d.ts
+2025-10-25 12:48:29,630 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\write-file-atomic\node_modules\signal-exit\dist\cjs\browser.d.ts
+2025-10-25 12:48:29,632 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\write-file-atomic\node_modules\signal-exit\dist\mjs\browser.d.ts
+2025-10-25 12:48:29,672 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\@istanbuljs\load-nyc-config\node_modules\.bin\js-yaml.cmd
+2025-10-25 12:48:29,826 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\@istanbuljs\load-nyc-config\node_modules\.bin\js-yaml.ps1
+2025-10-25 12:48:29,832 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\@jest\reporters\node_modules\glob\dist\esm\ignore.d.ts
+2025-10-25 12:48:29,834 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\jest-config\node_modules\glob\dist\commonjs\ignore.d.ts
+2025-10-25 12:48:29,842 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\jest-config\node_modules\glob\dist\esm\ignore.d.ts
+2025-10-25 12:48:29,853 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\jest-runtime\node_modules\glob\dist\commonjs\ignore.d.ts
+2025-10-25 12:48:29,868 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\jest-runtime\node_modules\glob\dist\esm\ignore.d.ts
+2025-10-25 12:48:29,876 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\es-abstract\2019\UnicodeEscape.js
+2025-10-25 12:48:29,888 - INFO - Starting directory scan: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules
+2025-10-25 12:49:03,103 - INFO - Scan complete: 25722 files found, 0 files skipped

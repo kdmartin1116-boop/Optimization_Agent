@@ -1,0 +1,10 @@
+2025-10-25 18:49:17,547 - INFO - Starting optimization scan of: C:\Users\xxcha\OneDrive\Pictures
+2025-10-25 18:49:17,547 - INFO - Starting directory scan: C:\Users\xxcha\OneDrive\Pictures
+2025-10-25 18:49:21,640 - INFO - Scan complete: 1375 files found, 0 files skipped
+2025-10-25 18:49:21,729 - INFO - Deletion safety check passed: 3 files, 0.005 GB
+2025-10-25 18:49:21,742 - INFO - Creating backup in backup_20251025_184921
+2025-10-25 18:49:21,795 - INFO - Deleted: C:\Users\xxcha\OneDrive\Pictures\Camera Roll\2023\08\20230803_025106784_iOS.jpg
+2025-10-25 18:49:21,802 - INFO - Deleted: C:\Users\xxcha\OneDrive\Pictures\Camera Roll 1\20250619_175239.jpg
+2025-10-25 18:49:21,812 - INFO - Deleted: C:\Users\xxcha\OneDrive\Pictures\Camera Roll 1\20250619_175420.jpg
+2025-10-25 18:49:21,815 - INFO - Starting directory scan: C:\Users\xxcha\OneDrive\Pictures
+2025-10-25 18:49:23,681 - INFO - Scan complete: 1372 files found, 0 files skipped

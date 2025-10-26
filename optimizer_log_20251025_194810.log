@@ -1,0 +1,8 @@
+2025-10-25 19:48:10,854 - INFO - Starting optimization scan of: C:\Users\xxcha\OneDrive\Documents
+2025-10-25 19:48:10,854 - INFO - Starting directory scan: C:\Users\xxcha\OneDrive\Documents
+2025-10-25 19:48:12,344 - INFO - Scan complete: 156 files found, 0 files skipped
+2025-10-25 19:48:12,411 - INFO - Deletion safety check passed: 1 files, 0.000 GB
+2025-10-25 19:48:12,411 - INFO - Creating backup in backup_20251025_194812
+2025-10-25 19:48:12,506 - INFO - Deleted: C:\Users\xxcha\OneDrive\Documents\Letter of Intent to Homeschool.txt
+2025-10-25 19:48:12,507 - INFO - Starting directory scan: C:\Users\xxcha\OneDrive\Documents
+2025-10-25 19:48:12,696 - INFO - Scan complete: 155 files found, 0 files skipped

@@ -1,0 +1,5 @@
+2025-10-25 20:51:52,187 - INFO - Starting optimization scan of: C:\Users\xxcha\OneDrive\Desktop
+2025-10-25 20:51:52,188 - INFO - Starting directory scan: C:\Users\xxcha\OneDrive\Desktop (excluding: .venv, .git, node_modules, __pycache__)
+2025-10-25 20:52:40,672 - INFO - Scan complete: 20968 files found, 0 files skipped
+2025-10-25 20:58:25,172 - INFO - Starting directory scan: C:\Users\xxcha\OneDrive\Desktop (excluding: .venv, .git, node_modules, __pycache__)
+2025-10-25 20:59:09,761 - INFO - Scan complete: 20968 files found, 0 files skipped

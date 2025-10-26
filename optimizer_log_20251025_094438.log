@@ -1,0 +1,6 @@
+2025-10-25 09:44:38,055 - INFO - Starting optimization scan of: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff
+2025-10-25 09:44:38,056 - INFO - Starting directory scan: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff
+2025-10-25 09:46:05,985 - INFO - Scan complete: 64853 files found, 0 files skipped
+2025-10-25 09:59:56,220 - ERROR - Safety check failed: Attempting to delete 15473 files, which exceeds safety limit of 1000
+2025-10-25 09:59:56,240 - INFO - Starting directory scan: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff
+2025-10-25 10:01:20,123 - INFO - Scan complete: 64853 files found, 0 files skipped

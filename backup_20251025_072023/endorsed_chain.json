@@ -1,0 +1,17 @@
+{
+    "instrument_id": "WEB-UTIL-001",
+    "issuer": "Alabama Power",
+    "recipient": "Michaela Martin",
+    "amount": 142.87,
+    "currency": "USD",
+    "description": "Electric service for July 2025",
+    "endorsements": [
+        {
+            "endorser_name": "Michaela Martin",
+            "text": "Ucc 3-108; Without Recourse",
+            "next_payee": "Kinetic Provider",
+            "prev_hash": "0ddd7ef6acbee14de09e14c6a411f0a583262af84b4e6d604545f86f55a22244",
+            "signature": "AEnWzC5JDoHgczq4drRbkdcZmOlzjetLhcq+QKvZn9+Un8zz4GJaHMITbxaXxB46RRytUjMaRmXrkpjh0P+TJ4VPcApfDOoq2QWzRovXw6h01Jn1UTDuB1kJPmh4oudMu/3ca8uq50k/byw+e6sEbogXgjypDxwHzZwZX3yHX6ajZyqVMuSs05jfUW7h0rM8oMnBAZ+Kf3Y1cSIH1rY7D/LhzidKOzwMsD6mzhAb7vEi/Te3dc2ex575aPTZQ8giu/2/uzRUnkabtd+Fy0XAPb6/2O+mxqdwh0AVb/HM/hn41PvyZid4cvinjyViObDwqffgdjN0YKD2TNpTt7C+kw=="
+        }
+    ]
+}

@@ -1,0 +1,8 @@
+2025-10-25 18:53:41,823 - INFO - Starting optimization scan of: C:\Users\xxcha\Documents
+2025-10-25 18:53:41,824 - INFO - Starting directory scan: C:\Users\xxcha\Documents
+2025-10-25 18:53:42,075 - INFO - Scan complete: 48 files found, 0 files skipped
+2025-10-25 18:53:42,138 - INFO - Deletion safety check passed: 1 files, 0.000 GB
+2025-10-25 18:53:42,154 - INFO - Creating backup in backup_20251025_185342
+2025-10-25 18:53:42,236 - INFO - Deleted: C:\Users\xxcha\Documents\ucc3_endorser\remedy_logs\2025-08-18_WEB-UTIL-001.json
+2025-10-25 18:53:42,257 - INFO - Starting directory scan: C:\Users\xxcha\Documents
+2025-10-25 18:53:42,318 - INFO - Scan complete: 47 files found, 0 files skipped

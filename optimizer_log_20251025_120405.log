@@ -1,0 +1,17 @@
+2025-10-25 12:04:05,214 - INFO - Starting optimization scan of: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules
+2025-10-25 12:04:05,214 - INFO - Starting directory scan: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules
+2025-10-25 12:04:44,730 - INFO - Scan complete: 25807 files found, 0 files skipped
+2025-10-25 12:08:10,707 - INFO - Deletion safety check passed: 10 files, 0.000 GB
+2025-10-25 12:08:10,721 - INFO - Creating backup in backup_20251025_120810
+2025-10-25 12:08:10,816 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\@jridgewell\trace-mapping\types\sort.d.mts.map
+2025-10-25 12:08:10,830 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\pure-rand\lib\types\distribution\UniformBigIntDistribution.d.ts
+2025-10-25 12:08:10,833 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\jest-config\node_modules\minimatch\dist\esm\assert-valid-pattern.js.map
+2025-10-25 12:08:10,849 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\jest-runtime\node_modules\minimatch\dist\esm\assert-valid-pattern.js.map
+2025-10-25 12:08:10,852 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\es-abstract\2016\GetIterator.js
+2025-10-25 12:08:10,855 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\es-abstract\2017\GetIterator.js
+2025-10-25 12:08:10,856 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\es-abstract\2018\GetIterator.js
+2025-10-25 12:08:10,858 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\es-abstract\2019\GetIterator.js
+2025-10-25 12:08:10,860 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\es-abstract\2025\ThisBooleanValue.js
+2025-10-25 12:08:10,862 - INFO - Deleted: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules\es-toolkit\dist\array\takeWhile.d.ts
+2025-10-25 12:08:10,863 - INFO - Starting directory scan: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules
+2025-10-25 12:08:44,194 - INFO - Scan complete: 25797 files found, 0 files skipped

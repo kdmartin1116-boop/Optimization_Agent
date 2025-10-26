@@ -1,0 +1,6 @@
+2025-10-25 11:42:04,541 - INFO - Starting optimization scan of: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules
+2025-10-25 11:42:04,545 - INFO - Starting directory scan: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules
+2025-10-25 11:42:30,976 - INFO - Scan complete: 25807 files found, 0 files skipped
+2025-10-25 11:45:53,106 - ERROR - Safety check failed: Attempting to delete 4427 files, which exceeds safety limit of 1000
+2025-10-25 11:45:53,115 - INFO - Starting directory scan: C:\Users\xxcha\OneDrive\Desktop\IndorsementStuff\new\frontend\node_modules
+2025-10-25 11:46:25,129 - INFO - Scan complete: 25807 files found, 0 files skipped
